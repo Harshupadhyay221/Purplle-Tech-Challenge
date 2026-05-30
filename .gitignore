@@ -50,6 +50,31 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
+# Model weights
+*.pt
+
+# Generated outputs
+entry_exit_poc/
+tracking_output/
+tracking_poc2/
+data/
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code
+.vscode/
 
 # Translations
 *.mo
